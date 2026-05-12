@@ -1,0 +1,14 @@
+[2026-05-12 09:40:56] URL: https://www.google.com Результат: Безпечний
+[2026-05-12 09:41:05] URL: https://faceb00k.com/login Результат: Безпечний
+[2026-05-12 09:41:33] URL: http://www.privat24.ua Результат: Підозрілий
+[2026-05-12 09:41:53] URL: https://secure-login.com/auth@user Результат: Підозрілий
+[2026-05-12 09:42:05] URL: https://www.example.com/login/auth?token=1234567890abcdef1234567890abcdef1234567890 Результат: Підозрілий
+[2026-05-12 09:53:42] URL: https://faceb00k.com/login Результат: Безпечний
+[2026-05-12 09:56:35] URL: https://www.google.com Результат: Безпечний
+[2026-05-12 09:56:43] URL: https://faceb00k.com/login Результат: Підозрілий
+[2026-05-12 09:57:03] URL: https://secure-login.com/auth@user Результат: Підозрілий
+[2026-05-12 10:01:52] URL: https://www.google.com Результат: Безпечний
+[2026-05-12 10:02:13] URL: https://faceb00k.com/login Результат: Підозрілий
+[2026-05-12 10:02:19] URL: http://www.privat24.ua Результат: Підозрілий
+[2026-05-12 10:02:25] URL: https://secure-login.com/auth@user Результат: Підозрілий
+[2026-05-12 10:02:32] URL: https://www.example.com/login/auth?token=1234567890abcdef1234567890abcdef1234567890 Результат: Підозрілий
